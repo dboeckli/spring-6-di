@@ -3,7 +3,8 @@ name: Maven Release
 on:
   workflow_dispatch:
 
-permissions: write-all
+permissions:
+  contents: read
 
 jobs:
   
@@ -62,6 +63,8 @@ jobs:
     name: Release
     runs-on: ubuntu-latest
     needs: [ check-branch, check-maven-version ]
+    permissions:
+      contents: write
     steps:
 
       - name: Checkout project
