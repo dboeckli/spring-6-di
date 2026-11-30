@@ -1,6 +1,13 @@
 # Spring 6 DI
 
-Spring Boot 4.1.1 / Spring Framework 7 dependency-injection (DI) learning project (Java 25). It demonstrates
+[![Maven Build](https://github.com/dboeckli/spring-6-di/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/spring-6-di/actions/workflows/maven-build.yml)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
+
+Spring Boot 4.2.0 / Spring Framework 7 dependency-injection (DI) learning project (Java 25). It demonstrates
 constructor injection and profile-driven bean selection (`@Profile` / `@Primary`) with a small
 `DatasourceService` hierarchy, exposed through Spring MVC and Spring Boot Actuator.
 
@@ -166,17 +173,14 @@ Development in an isolated Docker sandbox via [opencode-sandbox-kit](https://cod
 Prerequisites: `sbx` CLI, secrets (`sbx secret set github` + `sbx secret set github-maven`), IntelliJ-MCP registration
 (`sbx mcp add idea --url http://localhost:64615/stream --skip-ssrf-check`).
 
-Start (PowerShell) — multiline, with `--static-mcp idea`, pinned template version and a read-only host Maven cache
+Start (PowerShell) — multiline, with `--static-mcp idea,k8s,docker` and a read-only host Maven cache
 (no re-download of cached dependencies):
 
 ```powershell
-sbx run opencode `
-    --kit "git+https://codeberg.org/dboeckli/opencode-sandbox-kit.git#dir=opencode-agent" `
-    --template docker.cloudsmith.io/dboeckli/sbx/sbx-opencode-tooling:latest `
+sbx run docker.io/domboeckli/sbx-opencode:latest `
     --skills=off `
-    --static-mcp idea `
+    --static-mcp idea,k8s,docker `
     . `
-    "$env:USERPROFILE\.kube:ro" `
     "C:\development\maven-repo:ro"
 ```
 
