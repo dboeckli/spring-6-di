@@ -173,17 +173,14 @@ Development in an isolated Docker sandbox via [opencode-sandbox-kit](https://cod
 Prerequisites: `sbx` CLI, secrets (`sbx secret set github` + `sbx secret set github-maven`), IntelliJ-MCP registration
 (`sbx mcp add idea --url http://localhost:64615/stream --skip-ssrf-check`).
 
-Start (PowerShell) — multiline, with `--static-mcp idea`, pinned template version and a read-only host Maven cache
+Start (PowerShell) — multiline, with `--static-mcp idea,k8s,docker` and a read-only host Maven cache
 (no re-download of cached dependencies):
 
 ```powershell
-sbx run opencode `
-    --kit "git+https://codeberg.org/dboeckli/opencode-sandbox-kit.git#dir=opencode-agent" `
-    --template docker.cloudsmith.io/dboeckli/sbx/sbx-opencode-tooling:latest `
+sbx run docker.io/domboeckli/sbx-opencode:latest `
     --skills=off `
-    --static-mcp idea `
+    --static-mcp idea,k8s,docker `
     . `
-    "$env:USERPROFILE\.kube:ro" `
     "C:\development\maven-repo:ro"
 ```
 
