@@ -1,6 +1,7 @@
 # Spring 6 DI
 
 [![Maven Build](https://github.com/dboeckli/spring-6-di/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/spring-6-di/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-di&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-di)
@@ -183,4 +184,10 @@ sbx run docker.io/domboeckli/sbx-opencode:latest `
     . `
     "C:\development\maven-repo:ro"
 ```
+
+## Credits
+
+This project is based on the **Spring Framework / Spring Boot** courses by **John Thompson**
+([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+on Udemy. Many thanks for the excellent course material.
 
