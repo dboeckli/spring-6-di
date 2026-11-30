@@ -185,3 +185,9 @@ sbx run docker.io/domboeckli/sbx-opencode:latest `
     "C:\development\maven-repo:ro"
 ```
 
+## Credits
+
+This project is based on the **Spring Framework / Spring Boot** courses by **John Thompson**
+([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+on Udemy. Many thanks for the excellent course material.
+
